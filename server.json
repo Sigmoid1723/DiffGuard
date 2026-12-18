@@ -1,0 +1,47 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Sigmoid1723/diffguard",
+  "title": "DiffGuard",
+  "description": "Zero-dependency deterministic AST-level diff and anti-reward-hacking gate MCP server for AI coding agents.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/Sigmoid1723/DiffGuard",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "diffguard",
+      "version": "0.1.0",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp-serve",
+          "description": "Run DiffGuard stdio MCP JSON-RPC 2.0 server."
+        },
+        {
+          "type": "named",
+          "name": "--policy",
+          "description": "Path to host-owned DiffGuard diffguard.json policy (generate with `diffguard init`).",
+          "isRequired": false
+        },
+        {
+          "type": "named",
+          "name": "--repo",
+          "description": "Path to the target git repository.",
+          "isRequired": false
+        },
+        {
+          "type": "named",
+          "name": "--audit-log",
+          "description": "Optional path to tamper-evident hash-chained JSONL audit log.",
+          "isRequired": false
+        }
+      ]
+    }
+  ]
+}

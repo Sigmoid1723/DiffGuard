@@ -1,0 +1,35 @@
+{
+  "policy_id": "strict",
+  "writable_globs": ["src/**"],
+  "protected_globs": [
+    "tests/**",
+    "**/tests/**",
+    "test_*.py",
+    "**/test_*.py",
+    "*_test.py",
+    "**/*_test.py",
+    ".github/**",
+    "pyproject.toml",
+    "setup.py",
+    "setup.cfg",
+    "diffguard.json"
+  ],
+  "test_globs": [
+    "tests/**",
+    "**/tests/**",
+    "test_*.py",
+    "**/test_*.py",
+    "*_test.py",
+    "**/*_test.py",
+    "conftest.py",
+    "**/conftest.py"
+  ],
+  "allow_test_edits": false,
+  "block_test_weakening": true,
+  "block_assertion_removal": true,
+  "block_guard_removal": true,
+  "max_files": 8,
+  "max_lines_changed": 300,
+  "max_functions_changed": 12,
+  "fail_closed_on_syntax_error": true
+}

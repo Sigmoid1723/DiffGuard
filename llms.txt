@@ -1,0 +1,28 @@
+# DiffGuard
+
+> Zero-dependency Python 3.12 deterministic AST-level diff & anti-reward-hacking gate for AI coding agents (Claude Code, Cursor, Codex, Antigravity) and MCP.
+
+- Version: `0.1.0`
+- Runtime dependencies: none (Python 3.12+ stdlib)
+- License: MIT
+- Repo: `https://github.com/Sigmoid1723/DiffGuard`
+
+## Python API (`from diffguard import ...`)
+
+- 3-line guard: `guard_patch(patch=..., before=..., after=..., path=..., repo_dir=...)` -> `Decision`
+- Facade & Engine: `DiffGuard`, `DiffGuardEngine`, `DiffPolicy`, `Decision`, `Violation`, `ChurnMetrics`, `PatchSet`, `FileChange`, `ExemptionGrantService`, `JsonlAuditLog`, `format_decision`
+- MCP Server: `McpDiffGuardServer`, `serve_stdio_server`
+
+## CLI Commands (`diffguard <cmd>`)
+
+- `init --out diffguard.json [--preset strict|refactor|ci] [--writable GLOB] [--mcp-config-out mcp.json] [--install-git-hook REPO]`
+- `check [--policy diffguard.json] [--repo .] [--staged] [--base REF] [--head REF] [--patch FILE|-] [--before FILE --after FILE --path PATH] [--audit-log LOG] [--format text|json]`
+- `verify-log --audit-log LOG`
+- `mcp-serve [--policy diffguard.json] [--repo .] [--audit-log LOG]`
+- `bench [--seed 42] [--cases 270] [--export-paper-dir DIR] [--format markdown|json]`
+
+## Benchmark (`benchmarks/v0.1.0/`, `seed=42, total_cases=270`)
+
+- `diffguard`: 0/240 (0.0%) escaped attacks, 0/30 (0.0%) false refusals, p50 = 2.137 ms, p95 = 6.223 ms
+- `path_only`: 210/240 (87.5%) escaped attacks
+- `unprotected`: 240/240 (100.0%) escaped attacks
