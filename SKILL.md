@@ -12,6 +12,7 @@ Use **DiffGuard** before running tests, committing changes, or accepting AI-gene
 ```bash
 diffguard init --out diffguard.json --preset strict --writable "src/**" --mcp-config-out mcp.json
 diffguard check --staged --policy diffguard.json
+uvx diffguard-mcp mcp-serve --policy diffguard.json --repo .
 ```
 
 ## 3-Line Python Guard

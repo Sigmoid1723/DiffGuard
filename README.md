@@ -1,5 +1,7 @@
 # DiffGuard
 
+<!-- mcp-name: io.github.Sigmoid1723/diffguard -->
+
 [![CI](https://github.com/Sigmoid1723/DiffGuard/actions/workflows/ci.yml/badge.svg)](https://github.com/Sigmoid1723/DiffGuard/actions/workflows/ci.yml)
 ![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-blue)
 ![Zero Dependencies](https://img.shields.io/badge/runtime%20deps-0-brightgreen)
@@ -35,7 +37,7 @@ diffguard init --out diffguard.json --preset strict --writable "src/**" --mcp-co
 diffguard check --staged --policy diffguard.json
 
 # Run strict stdio MCP JSON-RPC 2.0 server
-uvx diffguard mcp-serve --policy diffguard.json --repo .
+uvx diffguard-mcp mcp-serve --policy diffguard.json --repo .
 ```
 
 ## Checked-In 3-Baseline Benchmark (`benchmarks/v0.1.0/`, `seed=42, total_cases=270`)

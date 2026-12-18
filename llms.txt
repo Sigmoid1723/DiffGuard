@@ -3,6 +3,7 @@
 > Zero-dependency Python 3.12 deterministic AST-level diff & anti-reward-hacking gate for AI coding agents (Claude Code, Cursor, Codex, Antigravity) and MCP.
 
 - Version: `0.1.0`
+- PyPI package: `diffguard-mcp` (`uvx diffguard-mcp mcp-serve ...`)
 - Runtime dependencies: none (Python 3.12+ stdlib)
 - License: MIT
 - Repo: `https://github.com/Sigmoid1723/DiffGuard`

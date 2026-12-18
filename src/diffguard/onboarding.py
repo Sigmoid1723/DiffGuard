@@ -61,7 +61,7 @@ def build_mcp_server_config(
     audit_log: Path | None = None,
 ) -> dict[str, Any]:
     """Build a standard mcpServers JSON snippet for Claude Code, Cursor, or Antigravity."""
-    args: list[str] = ["diffguard", "mcp-serve", "--policy", str(policy_path)]
+    args: list[str] = ["diffguard-mcp", "mcp-serve", "--policy", str(policy_path)]
     if repo_dir is not None:
         args.extend(["--repo", str(repo_dir)])
     if audit_log is not None:

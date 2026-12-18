@@ -1,0 +1,7 @@
+- id: diffguard
+  name: DiffGuard AST Anti-Reward-Hacking Gate
+  description: Deterministically blocks test weakening, security guard removal, and out-of-scope edits on staged changes.
+  entry: diffguard check --staged
+  language: python
+  pass_filenames: false
+  always_run: true
