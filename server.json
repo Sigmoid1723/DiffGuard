@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Sigmoid1723/diffguard",
   "title": "DiffGuard",
-  "description": "Zero-dependency deterministic AST-level diff and anti-reward-hacking gate MCP server for AI coding agents.",
+  "description": "Zero-dependency AST-level diff & anti-reward-hacking gate MCP server for AI coding agents.",
   "version": "0.1.0",
   "repository": {
     "url": "https://github.com/Sigmoid1723/DiffGuard",
