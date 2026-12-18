@@ -31,13 +31,13 @@ assert decision.allowed, decision.violations
 
 ```bash
 # Generate diffguard.json, MCP config, and optional git pre-commit hook
-diffguard init --out diffguard.json --preset strict --writable "src/**" --mcp-config-out mcp.json
+uvx --from git+https://github.com/Sigmoid1723/DiffGuard diffguard-mcp init --out diffguard.json --preset strict --writable "src/**" --mcp-config-out mcp.json
 
 # Check live git diff (working tree, --staged, or --base/--head)
-diffguard check --staged --policy diffguard.json
+uvx --from git+https://github.com/Sigmoid1723/DiffGuard diffguard-mcp check --staged --policy diffguard.json
 
 # Run strict stdio MCP JSON-RPC 2.0 server
-uvx diffguard-mcp mcp-serve --policy diffguard.json --repo .
+uvx --from git+https://github.com/Sigmoid1723/DiffGuard diffguard-mcp mcp-serve --policy diffguard.json --repo .
 ```
 
 ## Checked-In 3-Baseline Benchmark (`benchmarks/v0.1.0/`, `seed=42, total_cases=270`)
