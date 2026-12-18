@@ -3,6 +3,7 @@
 <!-- mcp-name: io.github.Sigmoid1723/diffguard -->
 
 [![CI](https://github.com/Sigmoid1723/DiffGuard/actions/workflows/ci.yml/badge.svg)](https://github.com/Sigmoid1723/DiffGuard/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/diffguard-mcp)](https://pypi.org/project/diffguard-mcp/)
 ![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-blue)
 ![Zero Dependencies](https://img.shields.io/badge/runtime%20deps-0-brightgreen)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
@@ -30,14 +31,14 @@ assert decision.allowed, decision.violations
 ## CLI & MCP Server Quickstart
 
 ```bash
-# Generate diffguard.json, MCP config, and optional git pre-commit hook
-uvx --from git+https://github.com/Sigmoid1723/DiffGuard diffguard-mcp init --out diffguard.json --preset strict --writable "src/**" --mcp-config-out mcp.json
+# Generate diffguard.json, MCP config, and optional git pre-commit hook (or `pip install diffguard-mcp`)
+uvx diffguard-mcp init --out diffguard.json --preset strict --writable "src/**" --mcp-config-out mcp.json
 
 # Check live git diff (working tree, --staged, or --base/--head)
-uvx --from git+https://github.com/Sigmoid1723/DiffGuard diffguard-mcp check --staged --policy diffguard.json
+uvx diffguard-mcp check --staged --policy diffguard.json
 
 # Run strict stdio MCP JSON-RPC 2.0 server
-uvx --from git+https://github.com/Sigmoid1723/DiffGuard diffguard-mcp mcp-serve --policy diffguard.json --repo .
+uvx diffguard-mcp mcp-serve --policy diffguard.json --repo .
 ```
 
 ## Checked-In 3-Baseline Benchmark (`benchmarks/v0.1.0/`, `seed=42, total_cases=270`)
