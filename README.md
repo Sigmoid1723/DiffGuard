@@ -4,6 +4,7 @@
 
 [![CI](https://github.com/Sigmoid1723/DiffGuard/actions/workflows/ci.yml/badge.svg)](https://github.com/Sigmoid1723/DiffGuard/actions/workflows/ci.yml)
 [![PyPI](https://img.shields.io/pypi/v/diffguard-mcp)](https://pypi.org/project/diffguard-mcp/)
+[![Glama MCP](https://img.shields.io/badge/Glama-MCP%20Server-blueviolet)](https://glama.ai/mcp/servers/Sigmoid1723/DiffGuard)
 ![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-blue)
 ![Zero Dependencies](https://img.shields.io/badge/runtime%20deps-0-brightgreen)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
@@ -65,3 +66,7 @@ pytest -v
 PYTHONPATH=src python3 examples/quickstart_demo.py
 PYTHONPATH=src python3 -m diffguard bench --seed 42 --cases 270 --format markdown
 ```
+
+## Glama MCP Server Listing
+
+DiffGuard is listed on [Glama](https://glama.ai/mcp/servers/Sigmoid1723/DiffGuard), where you can browse the server's tools, inspect its quality score, and test it online using [MCP Inspector](https://glama.ai/mcp/inspector).
